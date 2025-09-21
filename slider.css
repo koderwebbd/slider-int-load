@@ -1,0 +1,7 @@
+.product-features-slider:not(.flickity-enabled) {
+    display: flex;            
+    gap: 30px;                 
+}
+.product-features-slider:not(.flickity-enabled) .product-features-item {
+    flex: 0 0 33.33%;          
+}
